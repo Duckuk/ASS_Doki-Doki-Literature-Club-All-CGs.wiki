@@ -1,0 +1,12 @@
+Q: The script got stuck.  
+A: That has a tendency to happen; an RNG-based event that sometimes happens after finishing a poem in act 2 was especially annoying for me while trying to test the script.  
+The only thing you can do about it right now is press [ to stop the script and completely restart the game.
+
+Q: The script consistently gets stuck at a specific point in the game.  
+A: Create an issue describing where it gets stuck and I might try to fix it eventually.
+Better yet, if you're feeling particularly bored and also know a bit of AutoHotkey, fork the project, fix the issue, and then create a pull request.
+  https://help.github.com/en/articles/about-forks
+  https://help.github.com/en/articles/creating-a-pull-request-from-a-fork
+			
+Q: I've gone through the source code and I think I know how to make it better.  
+A: Fork it, make your improvements, test your improvements multiple times to make sure they actually improves things, and then create a pull request.
