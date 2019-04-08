@@ -7,6 +7,7 @@
   https://ddlc.moe
 * Scaling should be set to 125%
 * Resolution should be set to 1920x1080
+* A prayer to RNGesus
 ### Steps
 1. Make sure ASS_dokidoki-goodend.ahk & ASS_dokidoki-goodend_resources are in the root directory of Doki Doki Literature Club (i.e., wherever DDLC.exe is)
 2. Make sure that you are brought to the 'Warning Screen' when you run DDLC (DO NOT CLICK 'I agree.')  
