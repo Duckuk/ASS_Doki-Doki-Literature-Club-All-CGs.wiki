@@ -3,8 +3,8 @@
 * Windows (Tested on Windows 10 specifically, it's unlikely that it'll work on other OSs)
 * AutoHotkey (Tested on version 1.1.29.01, it's extremely unlikely that it'll work on 2.0)  
   https://www.autohotkey.com/
-* Doki Doki Literature Club (Non-Steam v1.1.1)  
-  https://ddlc.moe
+* Doki Doki Literature Club (v1.1.0)  
+  You can't 'officially' obtain v1.1.0 anymore, look in the description of [this](https://youtu.be/NmsLb5PhVYU) video
 * Scaling should be set to 125%
 * Resolution should be set to 1920x1080 (preferably native)
 * A prayer to RNGesus
